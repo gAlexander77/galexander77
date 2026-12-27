@@ -1,37 +1,5 @@
-### About Me
-
-I’m a software engineer, and building software is both my profession and my hobby.
-
-### Technologies I Work With
-
 <p>
-  Frontend:
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-161b22?style=flat&amp;logo=typescript&amp;logoColor=3178C6">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-161b22?style=flat&amp;logo=javascript&amp;logoColor=F7DF1E">
-  <img alt="React" src="https://img.shields.io/badge/React-161b22?style=flat&amp;logo=react&amp;logoColor=61DAFB">
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-161b22?style=flat&amp;logo=nextdotjs&amp;logoColor=white">
-  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-161b22?style=flat&amp;logo=tailwindcss&amp;logoColor=06B6D4">
+  <picture><source media="(max-width: 600px)" srcset="assets/intro-mobile.svg"><img align="top" alt="I solve problems by building. Product-focused engineer using AI to move faster and build efficiently. Frontend: TypeScript, JavaScript, React, Next.js, Tailwind CSS. Backend: Go, Python, FastAPI, Express, .NET, PHP, Laravel, AWS Lambda, TypeScript, JavaScript. Desktop: Rust, Tauri, Wails." src="assets/intro.svg" width="100%"></picture>
   <br>
-  Backend:
-  <img alt="Go" src="https://img.shields.io/badge/Go-161b22?style=flat&amp;logo=go&amp;logoColor=00ADD8">
-  <img alt="Python (FastAPI, AWS Lambda)" src="https://img.shields.io/badge/Python_(FastAPI,_AWS_Lambda)-161b22?style=flat&amp;logo=python&amp;logoColor=FFD43B">
-  <img alt="TypeScript (Express)" src="https://img.shields.io/badge/TypeScript_(Express)-161b22?style=flat&amp;logo=typescript&amp;logoColor=3178C6">
-  <img alt=".NET" src="https://img.shields.io/badge/.NET-161b22?style=flat&amp;logo=dotnet&amp;logoColor=B9A1FF">
-  <img alt="PHP (Laravel)" src="https://img.shields.io/badge/PHP_(Laravel)-161b22?style=flat&amp;logo=php&amp;logoColor=B0B3D6">
-  <br>
-  Desktop:
-  <img alt="Go (Wails)" src="https://img.shields.io/badge/Go_(Wails)-161b22?style=flat&amp;logo=go&amp;logoColor=00ADD8">
-  <img alt="Rust (Tauri)" src="https://img.shields.io/badge/Rust_(Tauri)-161b22?style=flat&amp;logo=rust&amp;logoColor=white">
-</p>
-
-### AI Experience
-
-<p>
-  AI coding tools I have used professionally and in my own projects:
-  <br>
-  <img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-161b22?style=flat&amp;logo=claude&amp;logoColor=D97757">
-  <img alt="Codex" src="https://img.shields.io/badge/Codex-161b22?style=flat">
-  <img alt="Cursor" src="https://img.shields.io/badge/Cursor-161b22?style=flat&amp;logo=cursor&amp;logoColor=white">
-  <br>
-  I built <a href="https://termhq.dev/">TermHQ</a> to manage AI coding tools that run in the terminal.
+  <picture><source media="(max-width: 600px)" srcset="assets/ai-tools-mobile.svg"><img align="top" alt="Agentic coding tools I use: Claude Code, Codex, Cursor, Antigravity" src="assets/ai-tools.svg" width="52.05%"></picture><a href="https://termhq.dev/"><picture><source media="(max-width: 600px)" srcset="assets/termhq-mobile.svg"><img align="top" alt="TermHQ: the workspace I built for coding agents. Visit site." src="assets/termhq.svg" width="47.9%"></picture></a>
 </p>
